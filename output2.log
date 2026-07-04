@@ -1,0 +1,405 @@
+    assessing index values
+    assessing ratings
+    calculating compound ratings
+
+
+
+
+:::::::::::::::: META LEARN FOR deepar with index
+
+MASE               - (108, 15)  - Best Model: LinearSVR C100    - train_err: 89552348.124330 +- 372663528.75 - test_err: 884890371.279232 +- 3965636813.22
+RMSE               - (108, 15)  - Best Model: SVR rbf           - train_err: 660182.766303 +- 3146776.26 - test_err: 1447526.952218 +- 6649241.26
+MAPE               - (108, 15)  - Best Model: DecisionTree      - train_err:   0.011237 +-       0.02 - test_err:   0.221629 +-       0.56
+parameters         - (108, 15)  - Best Model: FriedmanTree      - train_err:  21.217814 +-      27.78 - test_err: 1532.267076 +-    1987.67
+fsize              - (108, 15)  - Best Model: DecisionTree      - train_err:   1.631510 +-       4.51 - test_err: 3904.411806 +-    5735.59
+train_power_draw   - (108, 15)  - Best Model: Lasso A0.01       - train_err: 6638.746944 +-    7394.76 - test_err: 8300.403354 +-   11422.47
+train_running_time - (108, 15)  - Best Model: SVR rbf           - train_err:  48.782295 +-      71.88 - test_err:  89.082341 +-     199.78
+power_draw         - (108, 15)  - Best Model: Lasso A0.01       - train_err:   0.861036 +-       2.21 - test_err:   0.877496 +-       2.07
+running_time       - (108, 15)  - Best Model: ElasticNet A0.1   - train_err:   0.004427 +-       0.01 - test_err:   0.004520 +-       0.01
+
+
+
+
+:::::::::::::::: META LEARN FOR deepfactor with index
+
+MASE               - (108, 15)  - Best Model: LinearSVR C100    - train_err: 6954176265.087001 +- 26047529622.49 - test_err: 847926541174.618164 +- 3853100741228.83
+RMSE               - (108, 15)  - Best Model: ElasticNet A0.1   - train_err: 1295397777.737628 +- 10100466124.13 - test_err: 1600032502.523773 +- 10245595190.12
+MAPE               - (108, 15)  - Best Model: ElasticNet A0.1   - train_err: 14204070.449120 +- 100090869.67 - test_err: 14204064.024209 +- 100090870.33
+parameters         - (108, 15)  - Best Model: DecisionTree      - train_err:   3.105778 +-       7.76 - test_err: 683.720560 +-    1065.35
+fsize              - (108, 15)  - Best Model: FriedmanTree      - train_err:   0.067801 +-       0.36 - test_err: 1562.521550 +-    2352.73
+train_power_draw   - (108, 15)  - Best Model: SVR rbf           - train_err: 1099.093853 +-    1507.91 - test_err: 1654.717960 +-    2438.64
+train_running_time - (108, 15)  - Best Model: SVR rbf           - train_err:   9.057108 +-      15.64 - test_err:  13.961184 +-      23.62
+power_draw         - (108, 15)  - Best Model: ElasticNet A0.1   - train_err:   0.106705 +-       0.29 - test_err:   0.106378 +-       0.28
+running_time       - (108, 15)  - Best Model: ElasticNet A0.1   - train_err:   0.000648 +-       0.00 - test_err:   0.000686 +-       0.00
+
+
+
+
+:::::::::::::::: META LEARN FOR deeprenewal with index
+
+MASE               - (108, 15)  - Best Model: DecisionTree      - train_err: 38855804.445770 +- 403801326.51 - test_err: 4484911443.189122 +- 20304517007.18
+RMSE               - (108, 15)  - Best Model: DecisionTree      - train_err: 5459146.858475 +- 27349588.01 - test_err: 11098304.142034 +- 47564571.43
+MAPE               - (108, 15)  - Best Model: ElasticNet A0.1   - train_err:   0.438537 +-       0.44 - test_err:   0.678054 +-       0.75
+parameters         - (108, 15)  - Best Model: FriedmanTree      - train_err:   0.000000 +-       0.00 - test_err:  23.128319 +-      46.87
+fsize              - (108, 15)  - Best Model: DecisionTree      - train_err:   0.000000 +-       0.00 - test_err: 150.076592 +-     313.27
+train_power_draw   - (108, 15)  - Best Model: DecisionTree      - train_err: 4656.987395 +-    7947.57 - test_err: 35850.914039 +-   71845.72
+train_running_time - (108, 15)  - Best Model: Lasso A0.01       - train_err: 124.582306 +-     304.84 - test_err: 195.162617 +-     394.69
+power_draw         - (108, 15)  - Best Model: DecisionTree      - train_err:   0.206151 +-       0.40 - test_err:   3.434667 +-      14.06
+running_time       - (108, 15)  - Best Model: FriedmanTree      - train_err:   0.001221 +-       0.00 - test_err:   0.023640 +-       0.07
+
+
+
+
+:::::::::::::::: META LEARN FOR deepstate with index
+
+MASE               - (108, 15)  - Best Model: DecisionTree      - train_err: 530384.947821 +- 5511920.84 - test_err: 423993269.199479 +- 1819043666.99
+RMSE               - (108, 15)  - Best Model: SVR rbf           - train_err: 1216763.383097 +- 6497759.50 - test_err: 1829411.134254 +- 8799165.94
+MAPE               - (108, 15)  - Best Model: ElasticNet A1     - train_err:   0.073085 +-       0.11 - test_err:   0.080103 +-       0.11
+parameters         - (108, 15)  - Best Model: FriedmanTree      - train_err:  48.665773 +-     152.18 - test_err: 2269.458662 +-    2090.41
+fsize              - (108, 15)  - Best Model: FriedmanTree      - train_err:   0.292917 +-       1.56 - test_err: 3730.364355 +-    2824.95
+train_power_draw   - (108, 15)  - Best Model: FriedmanTree      - train_err: 35686.076331 +-   87978.92 - test_err: 134335.955476 +-  294837.87
+train_running_time - (108, 15)  - Best Model: DecisionTree      - train_err: 201.831169 +-     491.46 - test_err: 800.418312 +-    1770.26
+power_draw         - (108, 15)  - Best Model: DecisionTree      - train_err:   1.909454 +-      12.57 - test_err:   4.162064 +-      10.83
+running_time       - (108, 15)  - Best Model: DecisionTree      - train_err:   0.006373 +-       0.03 - test_err:   0.047575 +-       0.15
+
+
+
+
+:::::::::::::::: META LEARN FOR feedforward with index
+
+MASE               - (108, 15)  - Best Model: LinearSVR C1      - train_err: 102723928.874369 +- 427479963.24 - test_err: 278487410.514605 +- 1193898820.63
+RMSE               - (108, 15)  - Best Model: FriedmanTree      - train_err: 50641.253658 +-  352941.73 - test_err: 363776.656570 +- 1846763.72
+MAPE               - (108, 15)  - Best Model: ElasticNet A1     - train_err:   0.192737 +-       0.62 - test_err:   0.195286 +-       0.63
+parameters         - (108, 15)  - Best Model: DecisionTree      - train_err: 211.895042 +-     367.81 - test_err: 16015.747990 +-   23321.13
+fsize              - (108, 15)  - Best Model: FriedmanTree      - train_err: 116.374237 +-     347.80 - test_err: 25561.368615 +-   35495.05
+train_power_draw   - (108, 15)  - Best Model: Lasso A0.1        - train_err: 1572.225016 +-    4756.21 - test_err: 1596.314787 +-    4797.62
+train_running_time - (108, 15)  - Best Model: Lasso A0.1        - train_err:  12.599281 +-      33.49 - test_err:  12.878023 +-      33.76
+power_draw         - (108, 15)  - Best Model: LinearSVR C1      - train_err:   0.025495 +-       0.19 - test_err:   0.025509 +-       0.19
+running_time       - (108, 15)  - Best Model: LinearSVR C1      - train_err:   0.000077 +-       0.00 - test_err:   0.000077 +-       0.00
+
+
+
+
+:::::::::::::::: META LEARN FOR gpforecaster with index
+
+MASE               - (108, 15)  - Best Model: LinearSVR C100    - train_err: 296011381.941058 +- 1306956661.84 - test_err: 405040940.840269 +- 1679633144.11
+RMSE               - (108, 15)  - Best Model: DecisionTree      - train_err: 164897.263131 +-  957194.06 - test_err: 9810246.704342 +- 43026967.09
+MAPE               - (108, 15)  - Best Model: ElasticNet A1     - train_err:   0.101988 +-       0.10 - test_err:   0.104909 +-       0.10
+parameters         - (108, 15)  - Best Model: FriedmanTree      - train_err:   3.523239 +-       8.81 - test_err: 1028.362463 +-    4302.83
+fsize              - (108, 15)  - Best Model: DecisionTree      - train_err:  14.154468 +-      39.25 - test_err: 8908.661703 +-   36081.76
+train_power_draw   - (108, 15)  - Best Model: SVR rbf           - train_err: 4555.690774 +-   11785.03 - test_err: 8494.268317 +-   21828.36
+train_running_time - (108, 15)  - Best Model: ElasticNet A1     - train_err:  74.444776 +-     220.88 - test_err:  78.737533 +-     233.76
+power_draw         - (108, 15)  - Best Model: ElasticNet A0.1   - train_err:   0.123518 +-       0.25 - test_err:   0.156029 +-       0.31
+running_time       - (108, 15)  - Best Model: ElasticNet A0.1   - train_err:   0.000733 +-       0.00 - test_err:   0.000911 +-       0.00
+
+
+
+
+:::::::::::::::: META LEARN FOR mqcnn with index
+
+MASE               - (108, 15)  - Best Model: DecisionTree      - train_err: 41504977.312405 +- 259641354.21 - test_err: 61025722.086589 +- 496959631.98
+RMSE               - (108, 15)  - Best Model: FriedmanTree      - train_err: 3961.551614 +-   15430.76 - test_err: 599285.693082 +- 3173708.78
+MAPE               - (108, 15)  - Best Model: ElasticNet A1     - train_err:   0.076866 +-       0.13 - test_err:   0.082015 +-       0.14
+parameters         - (108, 15)  - Best Model: SVR poly          - train_err: 42741.215525 +-   97027.59 - test_err: 42616.700137 +-   97093.68
+fsize              - (108, 15)  - Best Model: DecisionTree      - train_err: 404.260423 +-     752.88 - test_err: 40917.590233 +-   79852.69
+train_power_draw   - (108, 15)  - Best Model: SVR rbf           - train_err: 3284.012693 +-    5301.41 - test_err: 6743.309560 +-   11210.99
+train_running_time - (108, 15)  - Best Model: SVR rbf           - train_err:  25.039346 +-      49.32 - test_err:  46.028539 +-      79.59
+power_draw         - (108, 15)  - Best Model: DecisionTree      - train_err:   0.037398 +-       0.12 - test_err:   0.106447 +-       0.26
+running_time       - (108, 15)  - Best Model: ElasticNet A0.1   - train_err:   0.000402 +-       0.00 - test_err:   0.000622 +-       0.00
+
+
+
+
+:::::::::::::::: META LEARN FOR mqrnn with index
+
+MASE               - (108, 15)  - Best Model: SVR rbf           - train_err: 534873326.184683 +- 3258201078.99 - test_err: 3412926780.389997 +- 11615805535.56
+RMSE               - (108, 15)  - Best Model: DecisionTree      - train_err: 4893258.112236 +- 26667112.73 - test_err: 10075381.740749 +- 44160730.18
+MAPE               - (108, 15)  - Best Model: ElasticNet A1     - train_err:   1.821018 +-       9.89 - test_err:   1.875976 +-       9.89
+parameters         - (108, 15)  - Best Model: SVR poly          - train_err: 64137.410699 +-  120462.67 - test_err: 63964.370048 +-  120587.83
+fsize              - (108, 15)  - Best Model: ElasticNet A0.01  - train_err: 200237.651661 +-  440581.54 - test_err: 208395.217079 +-  455220.42
+train_power_draw   - (108, 15)  - Best Model: ElasticNet A0.01  - train_err: 7828.524721 +-   16897.05 - test_err: 34294.792569 +-  225451.20
+train_running_time - (108, 15)  - Best Model: ElasticNet A0.01  - train_err:  55.324777 +-     112.75 - test_err: 808.996938 +-    3149.89
+power_draw         - (108, 15)  - Best Model: ElasticNet A0.1   - train_err:   0.076747 +-       0.14 - test_err:   0.081067 +-       0.14
+running_time       - (108, 15)  - Best Model: ElasticNet A0.1   - train_err:   0.000433 +-       0.00 - test_err:   0.000454 +-       0.00
+
+
+
+
+:::::::::::::::: META LEARN FOR nbeats with index
+
+MASE               - (108, 15)  - Best Model: FriedmanTree      - train_err: 6342354.910117 +- 44455054.77 - test_err: 1205485429.119327 +- 4337083334.66
+RMSE               - (108, 15)  - Best Model: Lasso A0.1        - train_err: 450350.130404 +- 2510094.06 - test_err: 451021.891187 +- 2512379.25
+MAPE               - (108, 15)  - Best Model: ElasticNet A0.1   - train_err:   0.054456 +-       0.17 - test_err:   0.055815 +-       0.17
+parameters         - (108, 15)  - Best Model: FriedmanTree      - train_err: 26539.003272 +-   39621.52 - test_err: 2347363.224125 +- 2578084.53
+fsize              - (108, 15)  - Best Model: FriedmanTree      - train_err: 38915.471035 +-  168943.77 - test_err: 3459321.462034 +- 5308902.43
+train_power_draw   - (108, 15)  - Best Model: ElasticNet A0.01  - train_err: 85664.660425 +-  168717.92 - test_err: 86712.725603 +-  166760.35
+train_running_time - (108, 15)  - Best Model: ElasticNet A0.1   - train_err: 405.815883 +-     756.73 - test_err: 410.489356 +-     752.61
+power_draw         - (108, 15)  - Best Model: SVR poly          - train_err:  17.745620 +-      44.92 - test_err:  16.185548 +-      39.88
+running_time       - (108, 15)  - Best Model: ElasticNet A0.01  - train_err:   0.053953 +-       0.11 - test_err:   0.054206 +-       0.11
+
+
+
+
+:::::::::::::::: META LEARN FOR tempfus with index
+
+MASE               - (108, 15)  - Best Model: LinearSVR C10     - train_err: 64720802.512244 +- 277914481.29 - test_err: 75586599.139185 +- 429839414.38
+RMSE               - (108, 15)  - Best Model: Ridge A1          - train_err: 210626.475364 +- 1184378.73 - test_err: 162521.357159 +- 1148970.38
+MAPE               - (108, 15)  - Best Model: ElasticNet A1     - train_err:   1.436771 +-       6.40 - test_err:   1.446673 +-       6.40
+parameters         - (108, 15)  - Best Model: FriedmanTree      - train_err: 128.794787 +-     288.39 - test_err: 11626.980792 +-   14945.04
+fsize              - (108, 15)  - Best Model: FriedmanTree      - train_err:  27.145260 +-      81.10 - test_err: 18782.274198 +-   18904.84
+train_power_draw   - (108, 15)  - Best Model: ElasticNet A0.01  - train_err: 6972.297326 +-    9305.27 - test_err: 73876.696313 +-  288534.20
+train_running_time - (108, 15)  - Best Model: Lasso A0.01       - train_err:  44.887823 +-      56.18 - test_err:  56.902325 +-      71.48
+power_draw         - (108, 15)  - Best Model: DecisionTree      - train_err:   0.061021 +-       0.09 - test_err:   0.444686 +-       2.98
+running_time       - (108, 15)  - Best Model: ElasticNet A0.1   - train_err:   0.001606 +-       0.00 - test_err:   0.001711 +-       0.00
+
+
+
+
+:::::::::::::::: META LEARN FOR wavenet with index
+
+MASE               - (108, 15)  - Best Model: ElasticNet A1     - train_err: 998381704.316872 +- 2979352987.83 - test_err: 1078686740.923637 +- 3231164951.99
+RMSE               - (108, 15)  - Best Model: SVR rbf           - train_err: 1605292.224385 +- 8242277.53 - test_err: 2691901.059725 +- 12343369.26
+MAPE               - (108, 15)  - Best Model: ElasticNet A0.1   - train_err:   0.168131 +-       0.19 - test_err:   0.205196 +-       0.23
+parameters         - (108, 15)  - Best Model: DecisionTree      - train_err:  10.185543 +-      29.51 - test_err: 6236.716934 +-    6997.91
+fsize              - (108, 15)  - Best Model: FriedmanTree      - train_err: 138.825009 +-     672.67 - test_err: 19096.299441 +-   13326.43
+train_power_draw   - (108, 15)  - Best Model: ElasticNet A0.01  - train_err: 46721.516816 +-  106481.41 - test_err: 61887.805042 +-  133000.13
+train_running_time - (108, 15)  - Best Model: Lasso A0.01       - train_err: 234.806822 +-     526.21 - test_err: 273.796497 +-     607.06
+power_draw         - (108, 15)  - Best Model: Ridge A0.1        - train_err:   2.743464 +-       6.56 - test_err:  69.597641 +-     314.11
+running_time       - (108, 15)  - Best Model: FriedmanTree      - train_err:   0.004944 +-       0.01 - test_err:   0.056214 +-       0.12
+
+
+
+
+:::::::::::::::: META LEARN FOR deepar with value
+
+MASE               - (108, 15)  - Best Model: FriedmanTree      - train_err:   0.880362 +-       1.68 - test_err: 1861151224.404592 +- 5552533345.33
+RMSE               - (108, 15)  - Best Model: Lasso A0.01       - train_err: 405491.116775 +- 1896554.93 - test_err: 2118120.222825 +- 9174310.33
+MAPE               - (108, 15)  - Best Model: FriedmanTree      - train_err:   0.018545 +-       0.02 - test_err:   0.158276 +-       0.20
+parameters         - (108, 15)  - Best Model: DecisionTree      - train_err:   0.000000 +-       0.00 - test_err: 195.555556 +-     555.69
+fsize              - (108, 15)  - Best Model: DecisionTree      - train_err:   0.000000 +-       0.00 - test_err: 796.833333 +-    2261.27
+train_power_draw   - (108, 15)  - Best Model: SVR sigmoid       - train_err: 11907.314453 +-   18989.64 - test_err: 12577.867924 +-   19135.26
+train_running_time - (108, 15)  - Best Model: SVR sigmoid       - train_err:  85.610016 +-     164.47 - test_err:  91.380791 +-     165.40
+power_draw         - (108, 15)  - Best Model: Lasso A0.1        - train_err:   0.480478 +-       0.51 - test_err:   1.391368 +-       2.42
+running_time       - (108, 15)  - Best Model: DecisionTree      - train_err:   0.000510 +-       0.00 - test_err:   0.008601 +-       0.02
+
+
+
+
+:::::::::::::::: META LEARN FOR deepfactor with value
+
+MASE               - (108, 15)  - Best Model: SVR poly          - train_err: 2156439463.281121 +- 5826040331.43 - test_err: 2155886709.213882 +- 5826191771.93
+RMSE               - (108, 15)  - Best Model: SVR poly          - train_err: 1297037273.651468 +- 10100293659.42 - test_err: 1291671993.518587 +- 10100922331.86
+MAPE               - (108, 15)  - Best Model: SVR poly          - train_err: 14204024.486173 +- 100090872.42 - test_err: 14255866.093422 +- 100075861.56
+parameters         - (108, 15)  - Best Model: DecisionTree      - train_err:   0.000000 +-       0.00 - test_err:  24.444444 +-      69.46
+fsize              - (108, 15)  - Best Model: DecisionTree      - train_err:   0.000000 +-       0.00 - test_err: 106.712963 +-     301.32
+train_power_draw   - (108, 15)  - Best Model: SVR sigmoid       - train_err: 3041.227981 +-    8166.94 - test_err: 3187.686354 +-    8173.11
+train_running_time - (108, 15)  - Best Model: SVR sigmoid       - train_err:  27.336025 +-      84.68 - test_err:  28.649985 +-      83.04
+power_draw         - (108, 15)  - Best Model: Lasso A0.01       - train_err:   0.047148 +-       0.08 - test_err:   0.101097 +-       0.28
+running_time       - (108, 15)  - Best Model: DecisionTree      - train_err:   0.000081 +-       0.00 - test_err:   0.001601 +-       0.01
+
+
+
+
+:::::::::::::::: META LEARN FOR deeprenewal with value
+
+MASE               - (108, 15)  - Best Model: SVR rbf           - train_err: 1861151231.313057 +- 5552533337.85 - test_err: 1861151233.417956 +- 5552533337.33
+RMSE               - (108, 15)  - Best Model: Linear Regression - train_err: 392097.377495 +- 1684265.50 - test_err: 9336664.007018 +- 46056732.78
+MAPE               - (108, 15)  - Best Model: ElasticNet A1     - train_err:   0.250092 +-       0.42 - test_err:   0.300044 +-       0.45
+parameters         - (108, 15)  - Best Model: DecisionTree      - train_err:   0.000000 +-       0.00 - test_err:   0.000000 +-       0.00
+fsize              - (108, 15)  - Best Model: DecisionTree      - train_err:   0.000000 +-       0.00 - test_err:   0.870370 +-       1.20
+train_power_draw   - (108, 15)  - Best Model: DecisionTree      - train_err: 2536.047036 +-    5108.79 - test_err: 38804.881437 +-   76176.62
+train_running_time - (108, 15)  - Best Model: DecisionTree      - train_err:  16.024157 +-      20.80 - test_err: 239.434400 +-     452.19
+power_draw         - (108, 15)  - Best Model: SVR rbf           - train_err:   1.880594 +-       5.42 - test_err:   2.882350 +-       6.06
+running_time       - (108, 15)  - Best Model: DecisionTree      - train_err:   0.000741 +-       0.00 - test_err:   0.018442 +-       0.04
+
+
+
+
+:::::::::::::::: META LEARN FOR deepstate with value
+
+MASE               - (108, 15)  - Best Model: SVR rbf           - train_err: 1861151222.798280 +- 5552533345.08 - test_err: 1861151223.376540 +- 5552533345.54
+RMSE               - (108, 15)  - Best Model: ElasticNet A0.01  - train_err: 724136.711691 +- 3227872.95 - test_err: 982962.745656 +- 4147263.28
+MAPE               - (108, 15)  - Best Model: ElasticNet A1     - train_err:   0.146812 +-       0.13 - test_err:   0.153638 +-       0.13
+parameters         - (108, 15)  - Best Model: DecisionTree      - train_err:   0.000000 +-       0.00 - test_err: 236.444444 +-     671.88
+fsize              - (108, 15)  - Best Model: DecisionTree      - train_err:   0.000000 +-       0.00 - test_err: 988.222222 +-    2806.01
+train_power_draw   - (108, 15)  - Best Model: DecisionTree      - train_err: 17738.519277 +-   41054.59 - test_err: 139380.278123 +-  253559.78
+train_running_time - (108, 15)  - Best Model: DecisionTree      - train_err: 102.697998 +-     243.19 - test_err: 829.618053 +-    1491.62
+power_draw         - (108, 15)  - Best Model: DecisionTree      - train_err:   0.374901 +-       0.36 - test_err:  18.788880 +-      65.03
+running_time       - (108, 15)  - Best Model: Lasso A0.01       - train_err:   0.026560 +-       0.02 - test_err:   0.123476 +-       0.37
+
+
+
+
+:::::::::::::::: META LEARN FOR feedforward with value
+
+MASE               - (108, 15)  - Best Model: SVR rbf           - train_err: 1861151223.022524 +- 5552533345.01 - test_err: 1861151223.627557 +- 5552533345.52
+RMSE               - (108, 15)  - Best Model: LinearSVR C100    - train_err: 789381.068880 +- 3653892.05 - test_err: 707312.861124 +- 3373567.82
+MAPE               - (108, 15)  - Best Model: DecisionTree      - train_err:   0.032439 +-       0.04 - test_err:   0.254984 +-       0.53
+parameters         - (108, 15)  - Best Model: DecisionTree      - train_err:  15.740741 +-      35.51 - test_err: 2766.296296 +-    3229.32
+fsize              - (108, 15)  - Best Model: DecisionTree      - train_err:  63.120370 +-     142.39 - test_err: 11065.314815 +-   12916.91
+train_power_draw   - (108, 15)  - Best Model: FriedmanTree      - train_err: 531.575207 +-     598.70 - test_err: 3535.457965 +-    7356.51
+train_running_time - (108, 15)  - Best Model: SVR sigmoid       - train_err:  32.324767 +-      87.79 - test_err:  32.912240 +-      82.39
+power_draw         - (108, 15)  - Best Model: DecisionTree      - train_err:   0.006696 +-       0.01 - test_err:   0.130895 +-       0.41
+running_time       - (108, 15)  - Best Model: DecisionTree      - train_err:   0.000040 +-       0.00 - test_err:   0.000742 +-       0.00
+
+
+
+
+:::::::::::::::: META LEARN FOR gpforecaster with value
+
+MASE               - (108, 15)  - Best Model: SVR rbf           - train_err: 1861151223.774323 +- 5552533344.28 - test_err: 1861151225.092752 +- 5552533344.44
+RMSE               - (108, 15)  - Best Model: Linear Regression - train_err: 413276.589302 +- 1762848.34 - test_err: 9394339.948929 +- 46158574.12
+MAPE               - (108, 15)  - Best Model: FriedmanTree      - train_err:   0.017884 +-       0.02 - test_err:   0.113698 +-       0.12
+parameters         - (108, 15)  - Best Model: Linear Regression - train_err:   0.000000 +-       0.00 - test_err:   0.000000 +-       0.00
+fsize              - (108, 15)  - Best Model: Lasso A1          - train_err:  25.589830 +-      16.14 - test_err: 1642.191558 +-    8062.48
+train_power_draw   - (108, 15)  - Best Model: SVR sigmoid       - train_err: 11676.684247 +-   32674.59 - test_err: 12152.607618 +-   32733.42
+train_running_time - (108, 15)  - Best Model: SVR rbf           - train_err: 106.027536 +-     329.54 - test_err: 112.300877 +-     331.27
+power_draw         - (108, 15)  - Best Model: FriedmanTree      - train_err:   0.023872 +-       0.06 - test_err:   0.366629 +-       0.97
+running_time       - (108, 15)  - Best Model: FriedmanTree      - train_err:   0.000121 +-       0.00 - test_err:   0.002154 +-       0.01
+
+
+
+
+:::::::::::::::: META LEARN FOR mqcnn with value
+
+MASE               - (108, 15)  - Best Model: DecisionTree      - train_err:   0.780935 +-       1.26 - test_err: 1861151223.773265 +- 5552533345.47
+RMSE               - (108, 15)  - Best Model: Lasso A0.01       - train_err: 270927.200272 +- 1014256.75 - test_err: 1753947.198124 +- 7671358.08
+MAPE               - (108, 15)  - Best Model: ElasticNet A1     - train_err:   0.166368 +-       0.15 - test_err:   0.180978 +-       0.16
+parameters         - (108, 15)  - Best Model: DecisionTree      - train_err:   0.000000 +-       0.00 - test_err: 3760.000000 +-    5327.52
+fsize              - (108, 15)  - Best Model: DecisionTree      - train_err:   0.000000 +-       0.00 - test_err: 15040.000000 +-   21296.38
+train_power_draw   - (108, 15)  - Best Model: SVR sigmoid       - train_err: 6413.358509 +-   14531.53 - test_err: 6727.883370 +-   14480.87
+train_running_time - (108, 15)  - Best Model: SVR sigmoid       - train_err:  52.256174 +-     142.10 - test_err:  55.736405 +-     140.46
+power_draw         - (108, 15)  - Best Model: Lasso A0.01       - train_err:   0.054136 +-       0.09 - test_err:   0.114573 +-       0.21
+running_time       - (108, 15)  - Best Model: FriedmanTree      - train_err:   0.000124 +-       0.00 - test_err:   0.001343 +-       0.00
+
+
+
+
+:::::::::::::::: META LEARN FOR mqrnn with value
+
+MASE               - (108, 15)  - Best Model: SVR sigmoid       - train_err: 1861151242.610255 +- 5552533338.04 - test_err: 1861151243.351577 +- 5552533337.73
+RMSE               - (108, 15)  - Best Model: Linear Regression - train_err: 392322.222424 +- 1684204.78 - test_err: 9346621.206165 +- 46102218.57
+MAPE               - (108, 15)  - Best Model: SVR rbf           - train_err:   1.669387 +-       9.80 - test_err:   1.929674 +-       9.87
+parameters         - (108, 15)  - Best Model: DecisionTree      - train_err:   0.000000 +-       0.00 - test_err: 9315.000000 +-   10676.73
+fsize              - (108, 15)  - Best Model: DecisionTree      - train_err:   0.000000 +-       0.00 - test_err: 37256.388889 +-   42684.16
+train_power_draw   - (108, 15)  - Best Model: SVR sigmoid       - train_err: 11190.923455 +-   23422.71 - test_err: 11453.386769 +-   23341.10
+train_running_time - (108, 15)  - Best Model: SVR sigmoid       - train_err:  87.555419 +-     195.71 - test_err:  89.413654 +-     192.57
+power_draw         - (108, 15)  - Best Model: DecisionTree      - train_err:   0.017772 +-       0.03 - test_err:   0.245751 +-       0.65
+running_time       - (108, 15)  - Best Model: DecisionTree      - train_err:   0.000122 +-       0.00 - test_err:   0.001370 +-       0.00
+
+
+
+
+:::::::::::::::: META LEARN FOR nbeats with value
+
+MASE               - (108, 15)  - Best Model: DecisionTree      - train_err:   0.473155 +-       0.60 - test_err: 1861151223.427730 +- 5552533345.65
+RMSE               - (108, 15)  - Best Model: DecisionTree      - train_err: 3069.603268 +-   10242.45 - test_err: 757763.594435 +- 4487113.38
+MAPE               - (108, 15)  - Best Model: SVR rbf           - train_err:   0.081825 +-       0.17 - test_err:   0.152808 +-       0.22
+parameters         - (108, 15)  - Best Model: DecisionTree      - train_err: 1922.374746 +-    3758.16 - test_err: 580033.075727 +-  905090.72
+fsize              - (108, 15)  - Best Model: DecisionTree      - train_err: 7689.577586 +-   15032.78 - test_err: 2339315.457216 +- 3614396.20
+train_power_draw   - (108, 15)  - Best Model: DecisionTree      - train_err: 18712.832646 +-   26197.70 - test_err: 122461.887430 +-  261831.81
+train_running_time - (108, 15)  - Best Model: DecisionTree      - train_err:  93.910758 +-     133.81 - test_err: 613.462336 +-    1342.41
+power_draw         - (108, 15)  - Best Model: Lasso A1          - train_err:   2.189888 +-       3.51 - test_err:   4.142416 +-       9.83
+running_time       - (108, 15)  - Best Model: ElasticNet A0.01  - train_err:   0.009637 +-       0.02 - test_err:   0.018506 +-       0.05
+
+
+
+
+:::::::::::::::: META LEARN FOR tempfus with value
+
+MASE               - (108, 15)  - Best Model: SVR rbf           - train_err: 1861151222.995111 +- 5552533345.07 - test_err: 1861151223.725929 +- 5552533345.46
+RMSE               - (108, 15)  - Best Model: LinearSVR C100    - train_err: 506051.631647 +- 2613342.67 - test_err: 442282.468831 +- 2391424.88
+MAPE               - (108, 15)  - Best Model: DecisionTree      - train_err:   0.145255 +-       0.71 - test_err:   1.507670 +-       6.32
+parameters         - (108, 15)  - Best Model: DecisionTree      - train_err:   0.000000 +-       0.00 - test_err: 1288.222222 +-    3660.63
+fsize              - (108, 15)  - Best Model: DecisionTree      - train_err:   0.000000 +-       0.00 - test_err: 5307.537037 +-   15079.19
+train_power_draw   - (108, 15)  - Best Model: DecisionTree      - train_err: 2016.353608 +-    2424.75 - test_err: 14776.757657 +-   17862.31
+train_running_time - (108, 15)  - Best Model: SVR sigmoid       - train_err:  53.842032 +-      68.30 - test_err:  59.502968 +-      71.19
+power_draw         - (108, 15)  - Best Model: ElasticNet A0.1   - train_err:   0.212298 +-       0.19 - test_err:   0.385504 +-       0.43
+running_time       - (108, 15)  - Best Model: DecisionTree      - train_err:   0.000277 +-       0.00 - test_err:   0.003383 +-       0.01
+
+
+
+
+:::::::::::::::: META LEARN FOR wavenet with value
+
+MASE               - (108, 15)  - Best Model: DecisionTree      - train_err:   1.318110 +-       1.74 - test_err: 1861151224.954747 +- 5552533344.31
+RMSE               - (108, 15)  - Best Model: Ridge A0.1        - train_err: 1251924.675211 +- 5996574.41 - test_err: 2598770.254102 +- 11612347.88
+MAPE               - (108, 15)  - Best Model: SVR rbf           - train_err:   0.123793 +-       0.12 - test_err:   0.265870 +-       0.21
+parameters         - (108, 15)  - Best Model: DecisionTree      - train_err:   0.000000 +-       0.00 - test_err: 1635.481481 +-    2584.92
+fsize              - (108, 15)  - Best Model: DecisionTree      - train_err:   0.000000 +-       0.00 - test_err: 6808.453704 +-   10765.48
+train_power_draw   - (108, 15)  - Best Model: SVR sigmoid       - train_err: 87417.416585 +-  197317.11 - test_err: 88980.010301 +-  198516.65
+train_running_time - (108, 15)  - Best Model: SVR sigmoid       - train_err: 432.500905 +-     998.38 - test_err: 440.790931 +-     998.50
+power_draw         - (108, 15)  - Best Model: SVR sigmoid       - train_err:  15.476844 +-      39.49 - test_err:  15.537489 +-      34.85
+running_time       - (108, 15)  - Best Model: FriedmanTree      - train_err:   0.003179 +-       0.00 - test_err:   0.080853 +-       0.16
+compound           - (1188, 15) -                               - train_err:   0.037572 +-       0.03 - test_err:   0.061916 +-       0.05
+{'LinearSVR C100': 5, 'SVR rbf': 20, 'DecisionTree': 63, 'FriedmanTree': 26, 'Lasso A0.01': 10, 'ElasticNet A0.1': 16, 'ElasticNet A1': 11, 'LinearSVR C1': 3, 'Lasso A0.1': 4, 'SVR poly': 6, 'ElasticNet A0.01': 9, 'LinearSVR C10': 1, 'Ridge A1': 1, 'Ridge A0.1': 2, 'SVR sigmoid': 15, 'Linear Regression': 4, 'Lasso A1': 2}
+added by sarthak value db:                                           configuration  ... contain_equal_length
+0     Train and Test - car_parts_dataset_without_mis...  ...                 True
+1     Train and Test - car_parts_dataset_without_mis...  ...                 True
+2     Train and Test - car_parts_dataset_without_mis...  ...                 True
+3     Train and Test - car_parts_dataset_without_mis...  ...                 True
+4     Train and Test - car_parts_dataset_without_mis...  ...                 True
+...                                                 ...  ...                  ...
+1183  Train and Test - traffic_weekly_dataset_468 - ...  ...                 True
+1184  Train and Test - traffic_weekly_dataset_468 - ...  ...                 True
+1185  Train and Test - traffic_weekly_dataset_468 - ...  ...                 True
+1186  Train and Test - traffic_weekly_dataset_468 - ...  ...                 True
+1187  Train and Test - traffic_weekly_dataset_468 - ...  ...                 True
+
+[1188 rows x 40 columns]
+added by sarthak index db:                                           configuration  ... contain_equal_length
+0     Train and Test - car_parts_dataset_without_mis...  ...                 True
+1     Train and Test - car_parts_dataset_without_mis...  ...                 True
+2     Train and Test - car_parts_dataset_without_mis...  ...                 True
+3     Train and Test - car_parts_dataset_without_mis...  ...                 True
+4     Train and Test - car_parts_dataset_without_mis...  ...                 True
+...                                                 ...  ...                  ...
+1183  Train and Test - traffic_weekly_dataset_468 - ...  ...                 True
+1184  Train and Test - traffic_weekly_dataset_468 - ...  ...                 True
+1185  Train and Test - traffic_weekly_dataset_468 - ...  ...                 True
+1186  Train and Test - traffic_weekly_dataset_468 - ...  ...                 True
+1187  Train and Test - traffic_weekly_dataset_468 - ...  ...                 True
+
+[1188 rows x 49 columns]
+added by sarthak index pred:       compound_index_train_pred  ...  compound_index_test_err
+0                      0.290070  ...                -0.061680
+1                      0.303225  ...                 0.117247
+2                      0.545397  ...                 0.139923
+3                      0.303802  ...                -0.144538
+4                      0.615651  ...                 0.070830
+...                         ...  ...                      ...
+1183                   0.447782  ...                -0.005887
+1184                   0.343323  ...                 0.050439
+1185                   0.278859  ...                -0.030466
+1186                   0.350300  ...                -0.011786
+1187                   0.203827  ...                 0.031494
+
+[1188 rows x 4 columns]
+added by sarthak compound direct:      compound_index_direct_train_pred  ... compound_index_direct_test_err
+0                            0.056122  ...                       0.019669
+1                            0.268372  ...                       0.297603
+2                            0.056512  ...                        0.04727
+3                            0.026633  ...                       0.115229
+4                                 1.0  ...                            0.0
+...                               ...  ...                            ...
+1183                          0.48465  ...                      -0.236794
+1184                         0.309963  ...                        0.19665
+1185                         0.002342  ...                       0.000477
+1186                         0.104794  ...                       0.010598
+1187                         0.011569  ...                       0.000361
+
+[1188 rows x 4 columns]
+added by sarthak final results:      (index, MASE_train_pred)  ...                              dataset_orig
+0                    0.904933  ...  car_parts_dataset_without_missing_values
+1                    0.119977  ...  car_parts_dataset_without_missing_values
+2                    0.507947  ...  car_parts_dataset_without_missing_values
+3                    0.685239  ...  car_parts_dataset_without_missing_values
+4                    0.919258  ...  car_parts_dataset_without_missing_values
+...                       ...  ...                                       ...
+1183                 0.989365  ...                    traffic_weekly_dataset
+1184                 0.679352  ...                    traffic_weekly_dataset
+1185                 0.798362  ...                    traffic_weekly_dataset
+1186                  0.98257  ...                    traffic_weekly_dataset
+1187                 0.655973  ...                    traffic_weekly_dataset
+
+[1188 rows x 137 columns]
